@@ -1,2 +1,2 @@
-requests>=2.31.0
+requests>=2.33.1
 websockets>=11.0.0
